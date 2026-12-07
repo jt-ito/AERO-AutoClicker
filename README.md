@@ -16,6 +16,16 @@ AERO is a next-generation automation toolkit designed for speed, reliability, an
 
 Whether you need a simple rapid-fire autoclicker or a complex, multi-input macro sequence, AERO handles it all natively on Windows without breaking a sweat.
 
+## Screenshots
+
+<div align="center">
+  <img src="docs/screenshots/clicker-dark.png" alt="AutoClicker tab, dark mode" width="270">
+  <img src="docs/screenshots/clicker-light.png" alt="AutoClicker tab, light mode" width="270">
+  <img src="docs/screenshots/macro.png" alt="Macro tab with recorded moves" width="270">
+  <br><br>
+  <img src="docs/screenshots/test-page.png" alt="Built-in 3D test page" width="640">
+</div>
+
 ## ✨ Features
 
 ### 🖱️ Advanced AutoClicking
